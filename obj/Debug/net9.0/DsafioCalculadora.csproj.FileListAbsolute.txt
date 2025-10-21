@@ -1,0 +1,15 @@
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\bin\Debug\net9.0\DsafioCalculadora.exe
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\bin\Debug\net9.0\DsafioCalculadora.deps.json
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\bin\Debug\net9.0\DsafioCalculadora.runtimeconfig.json
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\bin\Debug\net9.0\DsafioCalculadora.dll
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\bin\Debug\net9.0\DsafioCalculadora.pdb
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.AssemblyInfoInputs.cache
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.AssemblyInfo.cs
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.sourcelink.json
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.dll
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\refint\DsafioCalculadora.dll
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.pdb
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\DsafioCalculadora.genruntimeconfig.cache
+C:\Users\42639848895\Desktop\BackEndTorloni\DesafioCalculadora\obj\Debug\net9.0\ref\DsafioCalculadora.dll
